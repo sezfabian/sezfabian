@@ -11,23 +11,21 @@
 
 ## Hi, I’m Fabian
 
-I’m a **full-stack software engineer** based in the **United Kingdom**. I design data models, build APIs in Django and FastAPI, and develop web applications with React and Vue. At **Digital Placemaking Canada**, I lead a team working across software engineering, data analysis and machine learning. I maintain the production API and design shared data models so we can compare information from different city services.
-
-I earned an **MSc in Advanced Computing with Artificial Intelligence (Distinction)** at the University of Stirling. I work on **retrieval-augmented generation (RAG)** to ground model responses in source documents, and on **agentic software engineering**. At Turing, I led a team evaluating how well coding agents use tools, handle edge cases and solve multi-step engineering tasks. I also wrote automated tests with Playwright, Selenium and Pytest to check the results.
+**Full-stack software + AI engineer** based in the **United Kingdom**. with 5 years of experience designing data models, build APIs in Django, NodeJS and FastAPI, and developing web applications with React, NextJS and Vue. Leading teams working across software engineering, data analysis and machine learning at **Digital Placemaking Canada** and **Turing**. Architecting, Deploying and Maintaining API's and applied AI in production.
 
 ## Selected projects
 
-### [Endoville Health](https://github.com/sezfabian/endoville_frontend)
+### [Endoville Health](https://endovillehealth.com/)
 
-I connected a Next.js storefront to a [Django REST API](https://github.com/sezfabian/endoville_backend) for products, orders and payments. Customers can track their orders, and the backend handles payment updates from Stripe and IntaSend.
+Full-stack e-commerce platform built with Django and NextJS. Applying Agenting workers in automated cross border drop-shipping workflows.
 
 ### GuntuPOS
 
-I’m building a local-first point-of-sale system for retailers. The design uses a Flutter server to coordinate tills over the shop network during internet outages and sync sales with the cloud when the connection returns.
+I’m building a local-first AI augmented point-of-sale system for retailers(SMEs) based in Africa. Native Flutter server with OCR + fine-tuned Edge SLM for agentic workflows (sales, inventory, analytics & tax compliance), coordinate tills within localised shop network during internet outages and synced with the cloud when the connection returns.
 
 ### [Django Arc Pay](https://github.com/sezfabian/django_x402_arc)
 
-I wrote a Django decorator that lets developers charge per API request. It uses the x402 payment flow to verify and settle USDC payments on Arc before running the view.
+A Django decorator that lets developers charge per API request. It uses the x402 payment flow to verify and settle USDC payments on Arc in milliseconds before running the view.
 
 ### [Traffic anomaly detection](https://github.com/sezfabian/Spatio-Temporal-Anomaly-Detection-of-Urban-Mobility)
 
@@ -38,7 +36,7 @@ How do you tell a normal rush hour from a disruption? I combined Toronto travel 
 | Area | Stack |
 | --- | --- |
 | Backend and data | Python, Django, FastAPI, PostgreSQL, Redis, SQL |
-| Web and mobile | TypeScript, JavaScript, React, Next.js, Vue, Flutter |
+| Web and mobile | TypeScript, JavaScript, React, Next.js, Vue, Nuxt.js Flutter |
 | AI and machine learning | PyTorch, PyTorch Geometric, scikit-learn, pandas, NumPy |
 | Testing and delivery | Pytest, Playwright, Selenium, Jest, Docker, AWS, Azure |
 
